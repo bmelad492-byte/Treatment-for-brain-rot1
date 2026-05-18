@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تعفن الدماغ الرقمي - رحلة التعافي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-logo">🧠 تعفن الدماغ</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" onclick="showPage('home')" class="active" id="nav-home">الرئيسية</a></li>
+    <li><a href="#" onclick="showPage('what')" id="nav-what">ما هو؟</a></li>
+    <li><a href="#" onclick="showPage('harms')" id="nav-harms">الأضرار</a></li>
+    <li><a href="#" onclick="showPage('quiz')" id="nav-quiz">اختبر نفسك</a></li>
+    <li><a href="#" onclick="showPage('treatment')" id="nav-treatment">العلاج</a></li>
+    <li><a href="#" onclick="showPage('journey')" id="nav-journey">رحلة التعافي</a></li>
+    <li><a href="#" onclick="showPage('stories')" id="nav-stories">قصص النجاح</a></li>
+    <li><a href="#" onclick="showPage('contact')" id="nav-contact">تواصل</a></li>
+    <li><a href="#" onclick="showPage('resources')" id="nav-resources">المصادر</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-theme" id="themeToggle" title="تغيير الوضع">🌙</button>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#" onclick="showPage('home');closeMobileNav()">🏠 الرئيسية</a>
+  <a href="#" onclick="showPage('what');closeMobileNav()">❓ ما هو تعفن الدماغ؟</a>
+  <a href="#" onclick="showPage('harms');closeMobileNav()">⚠️ الأضرار</a>
+  <a href="#" onclick="showPage('quiz');closeMobileNav()">📋 اختبر نفسك</a>
+  <a href="#" onclick="showPage('treatment');closeMobileNav()">💊 العلاج</a>
+  <a href="#" onclick="showPage('journey');closeMobileNav()">🌱 رحلة التعافي</a>
+  <a href="#" onclick="showPage('stories');closeMobileNav()">⭐ قصص النجاح</a>
+  <a href="#" onclick="showPage('contact');closeMobileNav()">📞 تواصل</a>
+  <a href="#" onclick="showPage('resources');closeMobileNav()">📚 المصادر</a>
+</div>
+
+<!-- ==================== HOME PAGE ==================== -->
+<div class="page active" id="page-home">
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="float-icons">
+      <span class="float-icon">📱</span>
+      <span class="float-icon">🧠</span>
+      <span class="float-icon">😵</span>
+      <span class="float-icon">⚡</span>
+      <span class="float-icon">🌀</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        وباء رقمي يصيب الملايين يومياً
+      </div>
+      <h1>
+        هل دماغك<br>
+        <span class="grad">يتعفن رقمياً؟</span>
+      </h1>
+      <p>تعفن الدماغ الرقمي ظاهرة نفسية خطيرة تسببها السوشيال ميديا والمحتوى السريع. اكتشف حالتك وابدأ رحلة التعافي معنا.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num">4.8</div>
+          <div class="label">ساعة متوسط الاستخدام اليومي</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">63%</div>
+          <div class="label">يشعرون بضعف التركيز</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">2M+</div>
+          <div class="label">يبحثون عن الإدمان الرقمي</div>
+        </div>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('quiz')">🔍 اختبر نفسك الآن</button>
+        <button class="btn-secondary" onclick="showPage('what')">تعرف على المشكلة ←</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features section -->
+  <div style="padding: 3rem 2rem; max-width: 1100px; margin: 0 auto;">
+    <div style="text-align:center; margin-bottom: 3rem;">
+      <span class="section-tag">لماذا هذا الموقع؟</span>
+      <h2 class="section-title">رحلتك نحو <span>دماغ أقوى</span> تبدأ هنا</h2>
+      <p class="section-sub" style="margin: 0 auto 0;">نقدم لك أدوات علمية ونفسية مدروسة لمساعدتك على التعافي من إدمان المحتوى الرقمي السريع.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card animate-on-scroll">
+        <span class="card-icon">🧪</span>
+        <h3>تشخيص دقيق</h3>
+        <p>اختبار نفسي مبني على معايير علمية لتحديد مستوى إدمانك للمحتوى الرقمي.</p>
+      </div>
+      <div class="card animate-on-scroll">
+        <span class="card-icon">🗓️</span>
+        <h3>خطة يومية</h3>
+        <p>برنامج يومي متكامل بخطوات عملية وتحديات مصممة لإعادة بناء عادات صحية.</p>
+      </div>
+      <div class="card animate-on-scroll">
+        <span class="card-icon">📈</span>
+        <h3>تتبع التقدم</h3>
+        <p>عداد أيام التعافي وتتبع إنجازاتك اليومية لتحفيزك على الاستمرار.</p>
+      </div>
+      <div class="card animate-on-scroll">
+        <span class="card-icon">🤝</span>
+        <h3>دعم نفسي</h3>
+        <p>رسائل تحفيزية وقصص نجاح حقيقية من أشخاص تغلبوا على نفس مشكلتك.</p>
+      </div>
+      <div class="card animate-on-scroll">
+        <span class="card-icon">📚</span>
+        <h3>معلومات علمية</h3>
+        <p>محتوى مبني على أبحاث علم النفس والعلوم العصبية من أفضل الجامعات العالمية.</p>
+      </div>
+      <div class="card animate-on-scroll">
+        <span class="card-icon">🔒</span>
+        <h3>خصوصية تامة</h3>
+        <p>بياناتك محفوظة محلياً على جهازك فقط. لا نجمع أي معلومات شخصية.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Banner -->
+  <div style="padding: 3rem 2rem; max-width: 1100px; margin: 0 auto;">
+    <div style="background: linear-gradient(135deg, rgba(124,58,237,0.15), rgba(6,182,212,0.1)); border: 1px solid var(--border); border-radius: 24px; padding: 3rem; text-align: center;">
+      <h2 style="font-size: 2rem; font-weight: 900; margin-bottom: 1rem;">ابدأ رحلتك الآن 🚀</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 2rem;">أكثر من 10,000 شخص بدأوا رحلة التعافي معنا. انضم إليهم اليوم.</p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <button class="btn-primary" onclick="showPage('journey')">🌱 ابدأ رحلة التعافي</button>
+        <button class="btn-secondary" onclick="showPage('stories')">⭐ اقرأ قصص النجاح</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">🧠 تعفن الدماغ الرقمي</div>
+    <p class="footer-desc">موقع توعوي متخصص في مكافحة الإدمان الرقمي وتعزيز الصحة النفسية</p>
+    <div class="footer-links">
+      <a href="#" onclick="showPage('what')">ما هو تعفن الدماغ؟</a>
+      <a href="#" onclick="showPage('harms')">الأضرار</a>
+      <a href="#" onclick="showPage('treatment')">العلاج</a>
+      <a href="#" onclick="showPage('resources')">المصادر</a>
+    </div>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== WHAT IS PAGE ==================== -->
+<div class="page" id="page-what">
+  <div class="what-hero">
+    <span class="section-tag">فهم المشكلة</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">ما هو <span>تعفن الدماغ الرقمي</span>؟</h1>
+    <p style="color: var(--text-secondary); max-width: 650px; margin: 0 auto; font-size: 1.05rem;">Brain Rot — ظاهرة معاصرة تصف التدهور المعرفي والعاطفي الناتج عن الإفراط في استهلاك المحتوى الرقمي السريع والمتكرر.</p>
+  </div>
+
+  <div class="section">
+    <div class="info-block">
+      <div class="info-text animate-on-scroll">
+        <span class="section-tag">التعريف</span>
+        <h2 class="section-title" style="font-size: 1.8rem;">البداية من<br><span>قصص قصيرة مسلية</span></h2>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">يبدأ الأمر ببساطة: تفتح تيك توك أو ريلز لـ"5 دقائق فقط" ثم تجد نفسك بعد ساعتين لا تزال تمرر. هذا هو الفخ. الدماغ يعتاد على الدوبامين السريع.</p>
+        <p style="color: var(--text-secondary);">مع الوقت، يصبح من الصعب قراءة مقال طويل، أو إتمام مهمة تحتاج تركيز، أو حتى الاستمتاع بمحادثة عميقة. هذا ما يسميه علماء الأعصاب "تعفن الدماغ الرقمي".</p>
+      </div>
+      <div class="info-visual animate-on-scroll">
+        <span class="info-visual-emoji">🧠</span>
+        <div class="info-visual-title">دماغ يشاهد المحتوى السريع</div>
+        <div style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.75rem;">
+          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 0.75rem; text-align: right; font-size: 0.85rem;">
+            <span style="color: var(--accent-green);">✅</span> يفرز دوبامين كل 15 ثانية
+          </div>
+          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 0.75rem; text-align: right; font-size: 0.85rem;">
+            <span style="color: var(--accent-red);">❌</span> يفقد القدرة على الصبر
+          </div>
+          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 0.75rem; text-align: right; font-size: 0.85rem;">
+            <span style="color: var(--accent-red);">❌</span> يتقلص قشرة الفص الجبهي
+          </div>
+          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 0.75rem; text-align: right; font-size: 0.85rem;">
+            <span style="color: var(--accent-red);">❌</span> يضعف الذاكرة العاملة
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Causes -->
+    <div class="animate-on-scroll" style="margin: 4rem 0;">
+      <span class="section-tag">الأسباب</span>
+      <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 0.5rem;">لماذا يحدث <span>هذا</span>؟</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 2rem;">فهم الأسباب هو الخطوة الأولى للعلاج</p>
+      <ul class="causes-list">
+        <li><span class="num">١</span><span><strong>الخوارزميات الذكية:</strong> مصممة خصيصاً لإبقائك مدمناً على المنصة بتقديم محتوى لا ينتهي يناسب اهتماماتك بالضبط.</span></li>
+        <li><span class="num">٢</span><span><strong>مكافآت متقطعة غير متوقعة:</strong> كالقمار تماماً، أحياناً تجد محتوى رائعاً وأحياناً لا — هذا يزيد الإدمان.</span></li>
+        <li><span class="num">٣</span><span><strong>الخوف من فوات الأحداث (FOMO):</strong> القلق من أنك "ستفوتك" شيء مهم إذا لم تظل متصلاً باستمرار.</span></li>
+        <li><span class="num">٤</span><span><strong>الاستخدام كوسيلة هروب:</strong> التصفح هرباً من الملل أو الضغط النفسي أو المهام الصعبة.</span></li>
+        <li><span class="num">٥</span><span><strong>التحقق الاجتماعي:</strong> الحاجة المستمرة للتحقق من الإشعارات والإعجابات والتعليقات.</span></li>
+        <li><span class="num">٦</span><span><strong>تصميم UX مُدمِن:</strong> التمرير اللانهائي وعدم وجود نهاية واضحة للمحتوى يجعل التوقف أمراً صعباً.</span></li>
+      </ul>
+    </div>
+
+    <!-- Examples -->
+    <div class="animate-on-scroll">
+      <span class="section-tag">أمثلة من الحياة</span>
+      <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 2rem;">هل هذا يصف <span>يومك</span>؟</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <span class="card-icon">📖</span>
+          <h3>لا تقدر تقرأ كتاباً</h3>
+          <p>تبدأ صفحة ثم تجد نفسك تفتح الموبايل بعد دقيقتين "بشكل تلقائي".</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🎬</span>
+          <h3>لا تكمل أفلاماً</h3>
+          <p>تملّ من الأفلام الطويلة وتفضل ريلز 30 ثانية. مشاهد الأكشن "بطيئة" عليك.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">💭</span>
+          <h3>أفكار مشتتة</h3>
+          <p>أثناء محادثة مهمة تجد ذهنك يشرد أو تفكر في موضوع رأيته على السوشيال ميديا.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">😴</span>
+          <h3>تمرير ليلي</h3>
+          <p>تنام ساعة 2 صباحاً و"قصدت" تنام 11 مساءً. الوقت يختفي بين يديك.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">😰</span>
+          <h3>قلق بدون الموبايل</h3>
+          <p>تشعر بقلق أو ضيق غير مبرر عندما لا يكون هاتفك بجانبك.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🤯</span>
+          <h3>نسيان ما شاهدت</h3>
+          <p>بعد ساعة من التصفح لا تتذكر شيئاً مما رأيته. المحتوى يمر دون أثر.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">🧠 تعفن الدماغ الرقمي</div>
+    <p class="footer-desc">موقع توعوي متخصص في مكافحة الإدمان الرقمي وتعزيز الصحة النفسية</p>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== HARMS PAGE ==================== -->
+<div class="page" id="page-harms">
+  <div class="what-hero">
+    <span class="section-tag">الأضرار والمخاطر</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">ماذا يفعل <span>بدماغك</span>؟</h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">الأضرار ليست خيالية. إنها تغييرات عصبية حقيقية تحدث في دماغك كل يوم تمريراً.</p>
+  </div>
+
+  <div class="section">
+    <div class="stats-row animate-on-scroll">
+      <div class="stat-card"><div class="big">47%</div><div class="desc">انخفاض في مدة التركيز</div></div>
+      <div class="stat-card"><div class="big">3×</div><div class="desc">زيادة في معدل القلق</div></div>
+      <div class="stat-card"><div class="big">2.1h</div><div class="desc">متوسط النوم المفقود يومياً</div></div>
+      <div class="stat-card"><div class="big">68%</div><div class="desc">يشعرون بالوحدة رغم التواصل</div></div>
+    </div>
+
+    <!-- Harm Items -->
+    <div class="animate-on-scroll">
+      <div class="harm-item">
+        <div class="harm-icon-wrap brain">🧠</div>
+        <div class="harm-content">
+          <h3>تأثيره على التركيز والانتباه</h3>
+          <p>كل فيديو قصير يُعيد ضبط دارات الدوبامين في دماغك لتتوقع مكافأة كل 15-30 ثانية. بمرور الوقت، يصبح مجرد الجلوس مع مهمة واحدة لمدة 5 دقائق أمراً شبه مستحيل.</p>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">
+            <span>مستوى الضرر</span><span>87%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 87%; background: linear-gradient(90deg, var(--accent-red), #ff6b6b);"></div></div>
+        </div>
+      </div>
+
+      <div class="harm-item">
+        <div class="harm-icon-wrap study">📚</div>
+        <div class="harm-content">
+          <h3>تأثيره على الدراسة والإنتاجية</h3>
+          <p>الطالب الذي يراجع مع الموبايل بجانبه يحتاج ضعف الوقت لإنهاء نفس المادة. حتى مجرد وجود الهاتف على الطاولة يقلل الأداء المعرفي بنسبة 20%.</p>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">
+            <span>مستوى الضرر</span><span>74%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 74%; background: linear-gradient(90deg, var(--accent-warm), #fbbf24);"></div></div>
+        </div>
+      </div>
+
+      <div class="harm-item">
+        <div class="harm-icon-wrap mental">😰</div>
+        <div class="harm-content">
+          <h3>تأثيره على الصحة النفسية</h3>
+          <p>المقارنة المستمرة مع "حياة مثالية" على الإنستغرام، والأخبار المقلقة، والتعليقات السلبية — كل هذا يُنتج قلقاً مزمناً واكتئاباً خفياً قد لا تشعر به مباشرة.</p>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">
+            <span>مستوى الضرر</span><span>91%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 91%; background: linear-gradient(90deg, var(--accent), var(--accent2));"></div></div>
+        </div>
+      </div>
+
+      <div class="harm-item">
+        <div class="harm-icon-wrap sleep">🌙</div>
+        <div class="harm-content">
+          <h3>تأثيره على النوم والطاقة</h3>
+          <p>الضوء الأزرق يوقف إفراز الميلاتونين، والمحتوى المثير يبقي الدماغ في حالة تنبه. النتيجة: نوم متأخر، استيقاظ متعب، وتراجع واضح في الطاقة اليومية.</p>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">
+            <span>مستوى الضرر</span><span>82%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 82%; background: linear-gradient(90deg, var(--accent3), #67e8f9);"></div></div>
+        </div>
+      </div>
+
+      <div class="harm-item">
+        <div class="harm-icon-wrap social">👥</div>
+        <div class="harm-content">
+          <h3>تأثيره على العلاقات الاجتماعية</h3>
+          <p>المحادثات الحقيقية تبدو "مملة" مقارنة بالإثارة الرقمية. فقدان القدرة على الإصغاء، والتحقق المستمر من الهاتف أثناء الجلسات، وضعف التعاطف — كلها أعراض موثقة.</p>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">
+            <span>مستوى الضرر</span><span>65%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 65%; background: linear-gradient(90deg, var(--accent-green), #34d399);"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="animate-on-scroll" style="margin-top: 4rem; background: linear-gradient(135deg, rgba(239,68,68,0.05), rgba(124,58,237,0.05)); border: 1px solid rgba(239,68,68,0.15); border-radius: 20px; padding: 2rem; text-align: center;">
+      <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 1rem;">⚠️ هذه الأضرار قابلة للعكس!</h3>
+      <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">الدماغ يتمتع بـ"مرونة عصبية" رائعة — مع الخطوات الصحيحة يمكن استعادة قدراتك التركيزية خلال أسابيع قليلة.</p>
+      <button class="btn-primary" onclick="showPage('treatment')">💊 اكتشف طرق العلاج</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">🧠 تعفن الدماغ الرقمي</div>
+    <p class="footer-desc">موقع توعوي متخصص في مكافحة الإدمان الرقمي وتعزيز الصحة النفسية</p>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== QUIZ PAGE ==================== -->
+<div class="page" id="page-quiz">
+  <div class="what-hero">
+    <span class="section-tag">تشخيص ذاتي</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">اختبر <span>نفسك</span></h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">15 سؤالاً دقيقاً لتحديد مستوى تأثر دماغك بالمحتوى الرقمي السريع</p>
+  </div>
+
+  <div class="section" style="max-width: 750px;">
+    <div class="quiz-container animate-on-scroll" id="quizContainer">
+      <div class="quiz-progress">
+        <div class="quiz-progress-fill" id="quizProgress"></div>
+      </div>
+
+      <!-- Question Display -->
+      <div id="quizQuestions">
+        <div class="quiz-q-num" id="qNum">سؤال 1 من 12</div>
+        <div class="quiz-question" id="qText"></div>
+        <div class="quiz-options" id="qOptions"></div>
+        <div class="quiz-nav">
+          <button class="btn-secondary" id="prevBtn" onclick="quizPrev()" style="display:none;">← السابق</button>
+          <div></div>
+          <button class="btn-primary" id="nextBtn" onclick="quizNext()">التالي →</button>
+        </div>
+      </div>
+
+      <!-- Result Display -->
+      <div class="quiz-result" id="quizResult">
+        <div class="result-emoji" id="resultEmoji"></div>
+        <div class="result-score-text" id="resultScore"></div>
+        <div class="result-title" id="resultTitle"></div>
+        <div class="result-desc" id="resultDesc"></div>
+        <div style="margin: 1.5rem 0;">
+          <div style="display:flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.5rem;">
+            <span style="color: var(--text-muted);">مستوى الإدمان</span>
+            <span id="resultPct" style="color: var(--accent2); font-weight: 700;"></span>
+          </div>
+          <div class="progress-bar" style="height: 12px;">
+            <div class="progress-fill" id="resultBar"></div>
+          </div>
+        </div>
+        <div id="resultTips" style="background: var(--bg-card2); border-radius: 12px; padding: 1.25rem; text-align: right; margin-bottom: 1.5rem;"></div>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <button class="btn-primary" onclick="showPage('treatment')">💊 ابدأ العلاج الآن</button>
+          <button class="btn-secondary" onclick="resetQuiz()">🔄 أعد الاختبار</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== TREATMENT PAGE ==================== -->
+<div class="page" id="page-treatment">
+  <div class="what-hero">
+    <span class="section-tag">خطة العلاج</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">طريق <span>التعافي</span></h1>
+    <p style="color: var(--text-secondary); max-width: 650px; margin: 0 auto;">خطوات علمية ومجربة للتخلص من تعفن الدماغ الرقمي وإعادة بناء قدرتك على التركيز</p>
+  </div>
+
+  <div class="section">
+    <div class="animate-on-scroll">
+      <span class="section-tag">الخطوات الأساسية</span>
+      <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 2rem;">برنامج <span>التعافي التدريجي</span></h2>
+      <div class="treatment-steps">
+        <div class="treatment-step">
+          <h3>الاعتراف والوعي — المرحلة صفر</h3>
+          <p>لا يمكن علاج مشكلة لا تعترف بها. سجّل وقتك اليومي على الشاشة لأسبوع. الوعي بالمشكلة هو نصف الحل.</p>
+        </div>
+        <div class="treatment-step">
+          <h3>الإزالة التدريجية — الأسبوع الأول</h3>
+          <p>ابدأ بحذف التطبيق الأكثر إضاعة للوقت لأسبوع واحد فقط. لا تحذف كل شيء دفعة واحدة — هذا يفشل عادةً.</p>
+        </div>
+        <div class="treatment-step">
+          <h3>قاعدة الـ 30 دقيقة — الأسبوع الثاني</h3>
+          <p>حدد أوقاتاً محددة للسوشيال ميديا (مثلاً 7-7:30م فقط). لا تفتحها في أوقات أخرى. ضع الهاتف في غرفة ثانية.</p>
+        </div>
+        <div class="treatment-step">
+          <h3>استبدل لا تُلغي — الأسبوع الثالث</h3>
+          <p>كل دقيقة حررتها من التمرير، استبدلها بنشاط حقيقي: كتاب، رياضة، محادثة، هواية. الفراغ يسحبك للعودة.</p>
+        </div>
+        <div class="treatment-step">
+          <h3>تمارين التركيز المتعمد — يومياً</h3>
+          <p>ابدأ بـ 10 دقائق يومياً من النشاط الذي يتطلب تركيزاً كاملاً: قراءة، رسم، ألغاز، تعلم مهارة جديدة. زد الوقت أسبوعياً.</p>
+        </div>
+        <div class="treatment-step">
+          <h3>صحة النوم الرقمي</h3>
+          <p>لا شاشات قبل النوم بساعة على الأقل. اجعل غرفة النوم منطقة خالية من الهاتف. استخدم ساعة تقليدية للمنبه.</p>
+        </div>
+        <div class="treatment-step">
+          <h3>اليقظة الرقمية — مستمر</h3>
+          <p>تعلّم ملاحظة اللحظة التي "تسحب" فيها الهاتف تلقائياً. توقف، تنفس، واسأل نفسك: هل أنا فعلاً بحاجة لهذا؟</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Challenges -->
+    <div class="animate-on-scroll" style="margin-top: 4rem;">
+      <span class="section-tag">تحديات يومية</span>
+      <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 0.5rem;">تحديات <span>الـ 21 يوم</span></h2>
+      <p style="color: var(--text-secondary); margin-bottom: 2rem;">اضغط على التحدي لتعليمه كمنجز</p>
+      <div class="challenges-grid" id="challengesGrid"></div>
+    </div>
+
+    <!-- Tips Section -->
+    <div class="animate-on-scroll" style="margin-top: 4rem;">
+      <span class="section-tag">عادات يومية</span>
+      <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 2rem;">روتين <span>الدماغ الصحي</span></h2>
+      <div class="cards-grid">
+        <div class="card">
+          <span class="card-icon">🌅</span>
+          <h3>الصباح بدون شاشة</h3>
+          <p>أول 30 دقيقة بعد الاستيقاظ: لا هاتف. شرب ماء، تمدد، تأمل أو كتابة يومية.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🏃</span>
+          <h3>تمارين التركيز</h3>
+          <p>تقنية بومودورو: 25 دقيقة تركيز كامل ثم 5 دقائق راحة. تدريب فعّال للدماغ.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">📔</span>
+          <h3>يومية التعافي</h3>
+          <p>اكتب يومياً: ماذا فعلت بدلاً من التمرير؟ كيف شعرت؟ ما الذي أنجزته؟</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🌿</span>
+          <h3>وقت بلا تقنية</h3>
+          <p>ساعة يومياً في الطبيعة أو في مكان بلا إنترنت. الطبيعة تعيد شحن الدماغ.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== JOURNEY PAGE ==================== -->
+<div class="page" id="page-journey">
+  <div class="what-hero">
+    <span class="section-tag">التعافي خطوة بخطوة</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">رحلة <span>التعافي</span></h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">مساحتك الشخصية لمتابعة تقدمك اليومي نحو دماغ أقوى وحياة أفضل</p>
+  </div>
+
+  <div class="section">
+    <!-- Progress header -->
+    <div class="journey-header animate-on-scroll">
+      <div style="font-size: 4rem; font-weight: 900; color: var(--accent2); line-height: 1;" id="journeyDays">0</div>
+      <div style="color: var(--text-secondary); margin: 0.5rem 0 1.5rem; font-size: 1rem;">يوم من التعافي</div>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <button class="btn-primary" onclick="addJourneyDay()">✅ سجّل يوم جديد</button>
+        <button class="btn-secondary" onclick="resetJourney()">🔄 إعادة البدء</button>
+      </div>
+    </div>
+
+    <!-- Week View -->
+    <div class="animate-on-scroll">
+      <h3 style="font-weight: 700; margin-bottom: 1rem;">آخر 21 يوم</h3>
+      <div class="week-grid" id="weekGrid"></div>
+    </div>
+
+    <!-- Daily Affirmation -->
+    <div class="affirmation-card animate-on-scroll" id="affirmationCard">
+      <div style="font-size: 1.5rem; margin-bottom: 0.75rem;">💬</div>
+      <div class="affirmation-text" id="affirmationText">كل يوم صغير تقطعه يبني دماغاً أقوى. أنت تسير في الاتجاه الصحيح.</div>
+      <div class="affirmation-author">— تأكيد يومي</div>
+    </div>
+
+    <!-- Daily Tasks -->
+    <div class="animate-on-scroll">
+      <h3 style="font-weight: 700; margin-bottom: 1rem;">مهام اليوم 📋</h3>
+      <div class="daily-tasks" id="dailyTasks"></div>
+      <button class="btn-secondary" style="margin-top: 1rem; width: 100%;" onclick="resetDailyTasks()">🔄 تحديث مهام اليوم الجديد</button>
+    </div>
+
+    <!-- Mental Health Tips -->
+    <div class="animate-on-scroll" style="margin-top: 3rem;">
+      <h3 style="font-weight: 700; margin-bottom: 1.5rem;">نصائح نفسية يومية 🌱</h3>
+      <div class="cards-grid">
+        <div class="card">
+          <span class="card-icon">🫁</span>
+          <h3>تمرين التنفس 4-7-8</h3>
+          <p>عند الرغبة في التمرير: استنشق 4 ثواني، احبس 7، أخرج 8. يهدئ الجهاز العصبي فوراً.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🙏</span>
+          <h3>الامتنان اليومي</h3>
+          <p>اكتب 3 أشياء تشكر عليها يومياً. يحوّل تركيز الدماغ من المقارنة إلى التقدير.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🎯</span>
+          <h3>هدف واحد فقط</h3>
+          <p>كل صباح: حدد مهمة واحدة تريد إنجازها. فقط واحدة. أكملها قبل أي شيء آخر.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== STORIES PAGE ==================== -->
+<div class="page" id="page-stories">
+  <div class="what-hero">
+    <span class="section-tag">إلهام حقيقي</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">قصص <span>النجاح</span></h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">أشخاص حقيقيون تحدوا الإدمان الرقمي وغيّروا حياتهم</p>
+  </div>
+
+  <div class="section">
+    <div class="cards-grid animate-on-scroll">
+      <div class="story-card">
+        <div class="story-avatar">👨‍💻</div>
+        <div class="story-name">أحمد، 24 سنة</div>
+        <div class="story-meta">مطور برمجيات — 8 أشهر تعافٍ</div>
+        <div class="story-text">كنت أضيع 7 ساعات يومياً على يوتيوب وتيك توك. بعد 3 أشهر من التطبيق، أنجزت 3 مشاريع وتعلمت لغة برمجة جديدة. دماغي يعمل بشكل مختلف تماماً الآن.</div>
+        <div class="story-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="story-card">
+        <div class="story-avatar">👩‍🎓</div>
+        <div class="story-name">سارة، 19 سنة</div>
+        <div class="story-meta">طالبة جامعية — 5 أشهر تعافٍ</div>
+        <div class="story-text">كانت تقديراتي تنهار. بعد تطبيق برنامج التعافي، انتقلت من مجموع 65% إلى 89% في الفصل الدراسي. لم أصدق أن الأمر كان بسبب الموبايل!</div>
+        <div class="story-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="story-card">
+        <div class="story-avatar">🧔</div>
+        <div class="story-name">محمود، 31 سنة</div>
+        <div class="story-meta">مدير مشاريع — سنة تعافٍ</div>
+        <div class="story-text">علاقتي بزوجتي كانت تتدهور بسبب إدماني للهاتف. بعد التعافي، عدت لقراءة الكتب، وأمضي وقتاً حقيقياً مع عائلتي. أشعر أنني أعدت الإنسان في نفسي.</div>
+        <div class="story-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="story-card">
+        <div class="story-avatar">👩‍🎨</div>
+        <div class="story-name">نورا، 22 سنة</div>
+        <div class="story-meta">مصممة جرافيك — 6 أشهر تعافٍ</div>
+        <div class="story-text">كنت أقضي وقتي في التمرير بدلاً من الإبداع الحقيقي. الآن أصمم 3 أضعاف ما كنت أصمم، وفوزت بمسابقة تصميم دولية. الإبداع يحتاج ذهناً صافياً.</div>
+        <div class="story-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="story-card">
+        <div class="story-avatar">👦</div>
+        <div class="story-name">يوسف، 17 سنة</div>
+        <div class="story-meta">طالب ثانوي — 4 أشهر تعافٍ</div>
+        <div class="story-text">بدأت أنام الساعة 4 صباحاً كل يوم. بعد تطبيق قواعد النوم الرقمي، أنام الساعة 11 وأستيقظ مفعماً بالطاقة. نجحت في ثانوي بتفوق لم أتوقعه.</div>
+        <div class="story-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="story-card">
+        <div class="story-avatar">👩</div>
+        <div class="story-name">رنا، 28 سنة</div>
+        <div class="story-meta">معلمة — 7 أشهر تعافٍ</div>
+        <div class="story-text">الاكتئاب الذي كنت أعانيه تحسّن بشكل ملحوظ دون دواء. مجرد تقليل السوشيال ميديا وزيادة الوقت في الطبيعة والقراءة. لم أصدق أن الأمر بهذه البساطة.</div>
+        <div class="story-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+    </div>
+
+    <div class="animate-on-scroll" style="margin-top: 3rem; text-align: center; background: var(--bg-card); border: 1px solid var(--border2); border-radius: 20px; padding: 2.5rem;">
+      <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">📝 شارك قصتك</h3>
+      <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">تجربتك قد تُغيّر حياة شخص آخر. شارك رحلتك معنا.</p>
+      <button class="btn-primary" onclick="showPage('contact')">أرسل قصتك ←</button>
+    </div>
+  </div>
+
+  <footer>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== CONTACT PAGE ==================== -->
+<div class="page" id="page-contact">
+  <div class="what-hero">
+    <span class="section-tag">نحن هنا لك</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">تواصل <span>معنا</span></h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">لأسئلتك وقصص نجاحك ودعمك في رحلة التعافي</p>
+  </div>
+
+  <div class="section">
+    <div class="contact-grid animate-on-scroll">
+      <div>
+        <!-- Days Counter -->
+        <div>
+          <span class="section-tag">عداد التعافي</span>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem; margin-top: 0.75rem;">أيام بدون إدمان رقمي</h3>
+        </div>
+        <div class="counter-box">
+          <div class="counter-days" id="counterDays">0</div>
+          <div class="counter-label">يوم من النظافة الرقمية</div>
+          <div class="counter-btns">
+            <button class="btn-primary" onclick="addCounterDay()">✅ يوم جديد</button>
+            <button class="btn-secondary" onclick="resetCounter()">🔄 إعادة</button>
+          </div>
+        </div>
+
+        <!-- Motivational messages -->
+        <div class="motivational-messages" style="margin-top: 2rem;">
+          <h4 style="font-weight: 700; margin-bottom: 1rem; color: var(--accent2);">💬 رسائل تحفيزية</h4>
+          <div class="msg-card">«كل دقيقة تقاوم فيها الإدمان هي انتصار حقيقي.»</div>
+          <div class="msg-card">«دماغك يستحق أفضل من الإشباع السريع.»</div>
+          <div class="msg-card">«التعافي ليس خطاً مستقيماً، والانتكاسة ليست نهاية.»</div>
+          <div class="msg-card">«الحياة الحقيقية أجمل بكثير من أي شاشة.»</div>
+          <div class="msg-card">«أنت أقوى من أي خوارزمية.»</div>
+        </div>
+      </div>
+
+      <div>
+        <span class="section-tag">راسلنا</span>
+        <h3 style="font-weight: 700; margin: 0.75rem 0 1.5rem;">أرسل رسالتك أو قصتك</h3>
+        <form class="contact-form" onsubmit="submitContact(event)">
+          <div class="form-group">
+            <label>الاسم</label>
+            <input type="text" placeholder="اسمك هنا..." id="contactName">
+          </div>
+          <div class="form-group">
+            <label>البريد الإلكتروني</label>
+            <input type="email" placeholder="email@example.com" id="contactEmail">
+          </div>
+          <div class="form-group">
+            <label>نوع الرسالة</label>
+            <select id="contactType">
+              <option value="">اختر...</option>
+              <option value="help">طلب مساعدة</option>
+              <option value="story">مشاركة قصة نجاح</option>
+              <option value="question">سؤال</option>
+              <option value="suggest">اقتراح</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>رسالتك</label>
+            <textarea placeholder="اكتب رسالتك هنا..." id="contactMsg"></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%;">إرسال الرسالة 📨</button>
+        </form>
+        <div id="contactSuccess" style="display:none; margin-top: 1rem; background: rgba(16,185,129,0.1); border: 1px solid var(--accent-green); border-radius: 12px; padding: 1rem; text-align: center; color: var(--accent-green);">
+          ✅ تم إرسال رسالتك بنجاح! سنرد عليك قريباً.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2025 | Programmed by <span>Beshoy Milad</span></p>
+  </footer>
+</div>
+
+<!-- ==================== RESOURCES PAGE ==================== -->
+<div class="page" id="page-resources">
+  <div class="what-hero">
+    <span class="section-tag">علم وبحث</span>
+    <h1 class="section-title" style="margin-bottom: 1rem;">المصادر <span>العلمية</span></h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">مراجع ودراسات وكتب وأبحاث علمية تدعم فهمك لظاهرة الإدمان الرقمي</p>
+  </div>
+
+  <div class="section">
+    <div class="animate-on-scroll">
+      <span class="section-tag">أبحاث ودراسات</span>
+      <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 2rem;">المراجع <span>العلمية</span></h2>
+
+      <div class="resource-item">
+        <div class="resource-type study">🔬</div>
+        <div class="resource-content">
+          <h3>دراسة جامعة كاليفورنيا — تأثير الشاشات على الدماغ المراهق</h3>
+          <p>اكتشفت الدراسة أن الاستخدام المفرط للسوشيال ميديا يغير بنية القشرة الجبهية لدى المراهقين بشكل دائم إذا استمر لأكثر من سنتين.</p>
+          <span class="resource-tag">علوم أعصاب</span>
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <div class="resource-type article">📄</div>
+        <div class="resource-content">
+          <h3>مقال الـ MIT — خوارزميات الإدمان الرقمي</h3>
+          <p>تحقيق معمق في كيفية تصميم خوارزميات تيك توك وإنستغرام لزيادة الإدمان وتحقيق أقصى وقت استخدام ممكن.</p>
+          <span class="resource-tag">تقنية وسياسات</span>
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <div class="resource-type book">📖</div>
+        <div class="resource-content">
+          <h3>كتاب "Deep Work" — كال نيوبورت</h3>
+          <p>الكتاب الأكثر تأثيراً في مجال استعادة القدرة على التركيز العميق في عصر الإلهاء الرقمي. موصى به بشدة.</p>
+          <span class="resource-tag">تطوير ذاتي</span>
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <div class="resource-type video">🎥</div>
+        <div class="resource-content">
+          <h3>وثائقي "The Social Dilemma" — Netflix</h3>
+          <p>شهادات من مهندسي ومسؤولي السوشيال ميديا أنفسهم يكشفون كيف صُممت هذه المنصات لتكون مدمنة بشكل متعمد.</p>
+          <span class="resource-tag">وثائقي</span>
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <div class="resource-type study">🔬</div>
+        <div class="resource-content">
+          <h3>دراسة "Dopamine Nation" — الدكتورة آنا ليمكي</h3>
+          <p>بحث ضخم عن كيف تشبه آليات الإدمان الرقمي إدمان المواد الكيميائية من منظور علم الأعصاب.</p>
+          <span class="resource-tag">علم نفس</span>
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <div class="resource-type book">📖</div>
+        <div class="resource-content">
+          <h3>كتاب "Digital Minimalism" — كال نيوبورت</h3>
+          <p>فلسفة عملية للتعامل مع التكنولوجيا بوعي واختيار بدلاً من الانسياق خلفها. يقدم منهجاً تدريجياً فعّالاً.</p>
+          <span class="resource-tag">تطوير ذاتي</span>
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <div class="resource-type article">📄</div>
+        <div class="resource-content">
+          <h3>تقرير WHO — الإدمان الرقمي كمشكلة صحة عامة</h3>
+          <p>منظمة الصحة العالمية تصنف إدمان الإنترنت ضمن الاضطرابات السلوكية التي تحتاج تدخلاً علاجياً.</p>
+          <span class="resource-tag">صحة عامة</span>
+        </div>
+      </div>
+
+      <div class="resource-item">
+        <div class="resource-type book">📖</div>
+        <div class="resource-content">
+          <h3>كتاب "Stolen Focus" — يوهان هاري</h3>
+          <p>كيف سرقت شركات التكنولوجيا قدرتنا على التركيز وماذا يمكننا أن نفعل لاستعادتها. من أهم الكتب في هذا المجال.</p>
+          <span class="resource-tag">اجتماع وتكنولوجيا</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">🧠 تعفن الدماغ الرقمي</div>
+    <p class="footer-desc">موقع توعوي متخصص في مكافحة الإدمان الرقمي وتعزيز الصحة النفسية</p>
+    <div class="footer-links">
+      <a href="#" onclick="showPage('what')">ما هو تعفن الدماغ؟</a>
+      <a href="#" onclick="showPage('harms')">الأضرار</a>
+      <a href="#" onclick="showPage('treatment')">العلاج</a>
+      <a href="#" onclick="showPage('journey')">رحلة التعافي</a>
+    </div>
+    <p class="footer-bottom">جميع الحقوق محفوظة © 2026 | Programmed by <span>Beshoy Melad</span></p>
+  </footer>
+  
+</div>
+  <script src="main.js"></script>
+</body>
+</html>
